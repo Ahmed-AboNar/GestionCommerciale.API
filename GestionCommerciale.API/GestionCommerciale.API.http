@@ -1,0 +1,6 @@
+@GestionCommerciale.API_HostAddress = http://localhost:5256
+
+GET {{GestionCommerciale.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
