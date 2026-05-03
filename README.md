@@ -1,47 +1,46 @@
-# Gestion Commerciale - Système de Gestion
+Gestion Commerciale - Business Management System
+A robust commercial management system (Sales, Purchases, Inventory, Accounting) developed using ASP.NET Core Web API 9 following Clean Architecture principles.
+Features
+Inventory Management
+Automatic stock updates during sales and purchases
+Sales & Purchases Management
+Full support for taxes and discounts
+Complete transaction tracking
+Accounting
+Profitability calculation
+Financial reports generation
+Security
+Authentication and Authorization using JWT Bearer
+ASP.NET Identity integration
+Localization
+API responses and error messages in French
+Exporting
+Export data to CSV / Excel formats
+Architecture
+The project is structured into four main layers:
+Domain
+Core entities and business logic
+Application
+Services, DTOs, mapping, and interfaces
+Infrastructure
+Data access (Entity Framework Core), security, and external services
+API
+RESTful endpoints, middlewares, and Swagger documentation
+Installation & Setup
+Prerequisites
+.NET 9 SDK
+SQL Server (LocalDB)
+Configuration
+Update the connection string in appsettings.json:
+"ConnectionStrings": {  "DefaultConnection": "Server=(localdb)\\mssqllocaldb;Database=GestionCommercialeDb;Trusted_Connection=True;MultipleActiveResultSets=true"}
+Run the Project
+Clone the repository
+Run the GestionCommerciale.API project
+The database will be created and seeded automatically on first run
+Default Seed User
+Email: admin@system.com
+Password: Admin123!
+API Documentation
+Swagger UI available in development mode:
+https://localhost:7030/swagger
 
-Système robuste de gestion commerciale (Ventes, Achats, Stock, Comptabilité) développé avec **ASP.NET Core Web API 9** en suivant l'architecture **Clean Architecture**.
-
-## Fonctionnalités
-
-- **Gestion des Stocks** : Mise à jour automatique des stocks lors des ventes et des achats.
-- **Gestion des Ventes & Achats** : Support complet des taxes et des remises.
-- **Comptabilité** : Calcul de la rentabilité et rapports financiers.
-- **Sécurité** : Authentification et autorisation via JWT Bearer et ASP.NET Identity.
-- **Localisation** : Réponses et messages d'erreur en Français 🇫🇷.
-- **Exports** : Exportation des données au format CSV/Excel.
-
-## Architecture
-
-Le projet est divisé en quatre couches :
-1. **Domain** : Entités et logique métier de base.
-2. **Application** : Services, DTOs, Mapping et Interfaces.
-3. **Infrastructure** : Accès aux données (EF Core), Sécurité et Services externes.
-4. **API** : Points d'entrée RESTful, Middlewares et Documentation Swagger.
-
-## Installation & Configuration
-
-### Prérequis
-- .NET 9 SDK
-- SQL Server (LocalDB)
-
-### Configuration
-Modifiez la chaîne de connexion dans `appsettings.json` :
-```json
-"ConnectionStrings": {
-  "DefaultConnection": "Server=(localdb)\\mssqllocaldb;Database=GestionCommercialeDb;Trusted_Connection=True;MultipleActiveResultSets=true"
-}
-```
-
-### Lancement
-1. Clonez le repository.
-2. Exécutez le projet `GestionCommerciale.API`.
-3. La base de données sera créée et initialisée automatiquement au premier lancement.
-
-## Identifiants par défaut (Seed Data)
-- **Email** : `admin@system.com`
-- **Mot de passe** : `Admin123!`
-
-## Documentation API
-Accédez au Swagger UI à l'adresse suivante (en mode développement) :
-`https://localhost:7030/swagger`
